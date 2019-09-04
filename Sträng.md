@@ -1,0 +1,1 @@
+Har jobbat med strängfunktioner men förstått ingenting.
